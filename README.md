@@ -1,326 +1,97 @@
 <div align="center">
-
-# 👩🏾‍💻 Ana Carolina Verna
-
-### Full Stack Developer | React • TypeScript • Java • Spring Boot
-
-**Transformando problemas reais em experiências digitais através de código.**
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ana_Carolina_Ver​​na-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/anacarolinaverna/)
-[![GitHub](https://img.shields.io/badge/GitHub-carolverna-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/carolverna)
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:160a2c,50:4c1d95,100:7c3aed&height=210&section=header&text=Ana%20Carolina%20Verna&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20Front-end%20Dev%20%E2%80%A2%20React%20%E2%80%A2%20TypeScript%20%E2%80%A2%20VTEX%20IO%20%E2%80%A2%20Node.js%20%E2%80%A2%20Python&descAlignY=62&descSize=17&descColor=ede9fe" alt="Ana Carolina Verna Banner" />
 </div>
 
----
-
-## ✨ Sobre mim
-
-```typescript
-const ana = {
-  role: "Full Stack Developer",
-  location: "Rio de Janeiro, Brasil 🇧🇷",
-  education: "Engenharia de Software",
-  
-  experience: [
-    "E-commerce Development",
-    "Front-end Development",
-    "API Integrations",
-    "Data & Automation"
-  ],
-
-  currentStack: [
-    "React",
-    "TypeScript",
-    "JavaScript",
-    "VTEX IO"
-  ],
-
-  backendJourney: [
-    "Java",
-    "Spring Boot",
-    "REST APIs",
-    "MySQL"
-  ],
-
-  mindset: "Build. Learn. Improve. Repeat. 🚀"
-};
-```
-
-Sou desenvolvedora com experiência em **desenvolvimento e sustentação de e-commerces**, trabalhando com **React, TypeScript, JavaScript, VTEX IO, APIs e GraphQL**.
-
-Minha trajetória em tecnologia também passa por **Python, SQL, automação e análise de dados**, o que me trouxe uma visão que vai além da interface: gosto de entender o problema, os dados, a regra de negócio e então transformar tudo isso em uma solução.
-
-Atualmente curso **Engenharia de Software** e estou aprofundando meus conhecimentos no ecossistema **Java + Spring Boot**, com foco em desenvolvimento Full Stack e Backend.
-
-> 🎯 Meu próximo desafio: atuar como **Desenvolvedora Full Stack / Java Júnior**, construindo produtos que resolvam problemas reais e evoluindo junto a um time de tecnologia.
-
----
-
-# 💻 Tech Stack
-
-### ⚡ Front-end
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,sass,bootstrap" />
+<p align="center">
+  <strong>Desenvolvedora Full Stack &amp; Front-end Júnior com código em produção</strong> — de grandes e-commerces <strong>VTEX IO</strong> a aplicativo publicado na <strong>Google Play</strong> e plataforma serverless com <strong>IA</strong>.<br/>
+  🎓 Cursando <strong>Engenharia de Software</strong> (Unicesumar · 12/2027) · 📍 Rio de Janeiro, Brasil · 🌐 Disponível para <strong>Remoto</strong> ou <strong>Híbrido (RJ)</strong>
 </p>
 
-`React` `TypeScript` `JavaScript` `HTML5` `CSS3` `Sass/SCSS` `Bootstrap`
-
-### ☕ Back-end
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/anacarolinaverna/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Ana%20Carolina%20Verna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://pulso.ninho-br.com" target="_blank">
+    <img src="https://img.shields.io/badge/Pulso%20(Ao%20Vivo)-IA%20Serverless-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Pulso ao vivo" />
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.ninho.familia" target="_blank">
+    <img src="https://img.shields.io/badge/Google%20Play-App%20Ninho-16A34A?style=for-the-badge&logo=google-play&logoColor=white" alt="Ninho Google Play" />
+  </a>
+  <a href="mailto:anacvernav@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-anacvernav%40gmail.com-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
-`Java` `Spring Boot` `Node.js` `REST APIs` `GraphQL` `JPA` `Hibernate`
+---
 
-### 🗄️ Dados
+### 🚀 Produtos & Entregas em Produção
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,python" />
+| Projeto | O que faz | Stack Principal | Status |
+| :--- | :--- | :--- | :---: |
+| **[Pulso](https://pulso.ninho-br.com)** | Plataforma web multilíngue (PT/EN/ES) e newsletter automatizada com curadoria por IA e double opt-in | `Node.js Serverless` `Upstash Redis` `Resend` `Gemini API` `Vercel` | 🟢 **Em Produção** |
+| **[Ninho](https://play.google.com/store/apps/details?id=com.ninho.familia)** | App mobile de rotina familiar, tarefas e mesada educativa com 8 temas Kids/Teen, PIN e adequação LGPD | `React Native` `Expo` `TypeScript` `Zustand` `Firebase` | 🟢 **Google Play** |
+| **Lojas VTEX IO (Avanti)** | Evolução e sustentação em produção (PDPs, buybox flutuante, checkout, Master Data, GraphQL) para clientes como Afubra, Recco, Carajás e Tatiana Loureiro | `VTEX IO` `React` `TypeScript` `Store Framework` `FastStore` `SCSS` | 🟢 **Produção** |
+| **Encaixa & Lume** | Web apps em React + TypeScript: radar de vagas com motor de score ATS e PWA offline multilíngue de foco/produtividade | `React` `TypeScript` `Vite` `APIs REST` `PWA` | 🟣 **Web Apps** |
+
+---
+
+### 💼 Trajetória Profissional
+
+- **Avanti** — *Desenvolvedora Front-end & Sustentação de E-commerce VTEX IO (Estágio)* · `Dez/2025 – Set/2026`
+  > React, TypeScript, Store Framework, FastStore, Master Data, GraphQL, troubleshooting de produção e releases em workspaces.
+- **Ogui** — *Estagiária de Divulgações e Soluções (Dados & BI)* · `Jul/2024 – Out/2025`
+  > Dashboards interativos no Power BI, Excel Avançado e indicadores operacionais / relatórios GRI.
+- **TIM Brasil** — *Estagiária em Revenue Accounting (Python & SQL)* · `Dez/2023 – Jun/2024`
+  > Automação de rotinas financeiras e conciliação de receitas pré-pagas com Python e SQL.
+- **TV Globo** — *Relatórios de Audiência (RPA) & Análise de Redes Sociais* · `Set/2022 – Dez/2024`
+  > Coleta automatizada via RPA (*Estrela da Casa*) e métricas digitais para Multishow, Canal Off e Bis.
+- **YetziCom** — *Atendimento e Insights Analyst* · `Nov/2020 – Abr/2023`
+  > Gestão de clientes corporativos, briefings técnicos e análise de KPIs de campanhas digitais.
+
+---
+
+### 🛠️ Stack Técnica
+
+**Front-end & Mobile**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3%20%2F%20SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+**E-commerce, Back-end & IA**  
+![VTEX](https://img.shields.io/badge/VTEX%20IO%20%2F%20FastStore-F71963?style=flat-square&logo=vtex&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Java](https://img.shields.io/badge/Java%20%2F%20Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Redis](https://img.shields.io/badge/Upstash%20Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini%20API-4285F4?style=flat-square&logo=google&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+**Dados, Automação & Cibersegurança (AppSec)**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL%20%2F%20MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![RPA](https://img.shields.io/badge/RPA%20%26%20Automação-5B21B6?style=flat-square&logo=robotframework&logoColor=white)
+![AppSec](https://img.shields.io/badge/Cibersegurança%20%2F%20AppSec-0F766E?style=flat-square&logo=owasp&logoColor=white)
+![Git](https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+### 🎓 Formação & Certificações
+
+- 🎓 **Bacharelado em Engenharia de Software** — Unicesumar *(Cursando · Previsão: Dez/2027)*
+- 🛡️ **Bootcamp Cibersegurança (AppSec, Redes & Logs HTTP)** — Santander / DIO *(Set/2026)*
+- ☕ **Formação Full Stack Java (Spring Boot, MySQL, JUnit)** — EBAC
+- 🛒 **VTEX IO & FastStore (Innovation Class)** — Avanti *(2026)*
+
+---
+
+<p align="center">
+  💬 <strong>Recrutadores e Tech Leads:</strong> estou disponível para contratação imediata (Júnior, Trainee ou Estágio · Remoto ou Híbrido RJ).<br/>
+  Chame no <a href="https://www.linkedin.com/in/anacarolinaverna/">LinkedIn</a> ou por e-mail em <a href="mailto:anacvernav@gmail.com">anacvernav@gmail.com</a>!
 </p>
-
-`MySQL` `PostgreSQL` `SQL` `Python`
-
-### 🛠️ Ferramentas & Workflow
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,npm" />
-</p>
-
-`Git` `GitHub` `Pull Requests` `Postman` `npm` `Yarn` `DevTools`
-
----
-
-# 🛒 Experiência com E-commerce
-
-Parte importante da minha experiência profissional está no desenvolvimento e sustentação de **e-commerces utilizando VTEX IO**.
-
-Já trabalhei com:
-
-```text
-🛍️ Product Pages        → PDPs, galerias, SKUs e buybox
-🔎 Search & Navigation   → Filtros, categorias e ordenação
-🛒 Shopping Experience  → Minicart, preços e parcelamento
-🔌 Integrations          → REST APIs, GraphQL e Master Data
-📱 Responsive UI         → Interfaces desktop e mobile
-🎨 Design to Code        → Implementações a partir do Figma
-🌿 Git Workflow          → Branches, PRs, reviews e conflitos
-🚀 Delivery              → Releases, workspaces e homologação
-```
-
-Essa experiência me ensinou que desenvolvimento não é apenas escrever código — é **entender requisitos, investigar problemas, avaliar alternativas e entregar uma solução que funcione para quem está do outro lado da tela.**
-
----
-
-# 🚀 Featured Projects
-
-<div align="center">
-
-### Estou transformando este GitHub em um laboratório de produtos reais. 🧪
-
-</div>
-
-### 💼 JobFlow
-
-**Sistema inteligente para gerenciamento de processos seletivos**
-
-`Java` `Spring Boot` `React` `TypeScript` `PostgreSQL`
-
-Uma aplicação Full Stack para organizar candidaturas, acompanhar processos seletivos e visualizar métricas da busca por oportunidades.
-
-**Planejado para incluir:**
-
-* 🔐 Autenticação e autorização
-* 💼 Gerenciamento de candidaturas
-* 🏢 Empresas e vagas
-* 📍 Pipeline de processos seletivos
-* 📊 Dashboard e métricas
-* 🔎 Filtros e pesquisas
-* 📝 Histórico das etapas
-* 🔔 Acompanhamento de entrevistas
-
-> 🚧 **Status:** em desenvolvimento
-
----
-
-### 🛍️ ShopFlow
-
-**E-commerce Full Stack inspirado em desafios reais de desenvolvimento**
-
-`Java` `Spring Boot` `React` `TypeScript` `PostgreSQL`
-
-Projeto criado para explorar uma arquitetura completa de e-commerce, aplicando conhecimentos adquiridos na minha experiência profissional sem utilizar código proprietário.
-
-**Planejado para incluir:**
-
-* 🛍️ Catálogo de produtos
-* 🔎 Busca e filtros
-* 📦 Controle de estoque
-* 🛒 Carrinho
-* 💳 Checkout simulado
-* 👤 Autenticação
-* 📋 Gerenciamento de pedidos
-* ⚙️ Painel administrativo
-
-> 📌 **Status:** planejado
-
----
-
-### 📊 DataPulse
-
-**Dados, automação e desenvolvimento em uma única aplicação**
-
-`Python / Java` `SQL` `React` `REST API`
-
-Uma plataforma para importar, processar e visualizar dados através de dashboards, conectando minha experiência anterior com **dados e automação** à minha atuação em desenvolvimento.
-
-**Planejado para incluir:**
-
-* 📁 Importação de dados
-* ⚙️ Processamento automatizado
-* 🧹 Tratamento e validação
-* 🔍 Consultas e filtros
-* 📈 Dashboard
-* 📊 Indicadores
-* 🔌 API para consumo dos dados
-
-> 📌 **Status:** planejado
-
----
-
-# 🧩 Um pouco do que já construí
-
-Durante minha experiência e formação, já trabalhei com desafios envolvendo:
-
-```text
-React + TypeScript
-       │
-       ├── Interfaces responsivas
-       ├── Componentização
-       ├── Gerenciamento de estado
-       │
-       ▼
-REST APIs / GraphQL
-       │
-       ├── Queries
-       ├── Mutations
-       ├── Integrações
-       │
-       ▼
-Backend / Data
-       │
-       ├── Node.js
-       ├── Master Data
-       ├── SQL
-       └── Python
-```
-
-Entre os projetos desenvolvidos, trabalhei em um fluxo de **perguntas e respostas associado a produtos**, conectando React/TypeScript, consultas e mutations GraphQL, resolvers no backend e persistência de dados.
-
----
-
-# 🌱 Atualmente evoluindo em
-
-```java
-public class CurrentJourney {
-
-    public static void main(String[] args) {
-
-        String[] learning = {
-            "Java",
-            "Spring Boot",
-            "Spring Security",
-            "REST APIs",
-            "JPA & Hibernate",
-            "JUnit & Mockito",
-            "SQL",
-            "Software Architecture",
-            "Clean Code"
-        };
-
-        System.out.println("Building the next version of myself 🚀");
-    }
-}
-```
-
-Além da prática profissional, estou cursando **Engenharia de Software** e concluindo minha formação em **Desenvolvimento Web Full Stack Java**.
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170"
-src="https://github-readme-stats.vercel.app/api?username=carolverna&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br"
-/>
-
-<img height="170"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=carolverna&layout=compact&theme=tokyonight&hide_border=true"
-/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img
-src="https://github-readme-streak-stats.herokuapp.com/?user=carolverna&theme=tokyonight&hide_border=true"
-/>
-
-</div>
-
----
-
-# 🐍 Contributions
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/carolverna/carolverna/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-# 🎯 2026 Goals
-
-```text
-[████████░░] Consolidar Java & Spring Boot
-[██████░░░░] Construir projetos Full Stack completos
-[█████░░░░░] Aprofundar testes automatizados
-[████░░░░░░] Evoluir em arquitetura de software
-[██████████] Continuar aprendendo 🚀
-```
-
-Minha meta não é apenas acumular tecnologias no currículo.
-
-É conseguir **entender problemas → projetar soluções → desenvolver → testar → entregar.**
-
----
-
-# 🤝 Let's connect
-
-<div align="center">
-
-### Tem uma oportunidade, projeto ou simplesmente quer trocar uma ideia sobre tecnologia?
-
-Estou aberta a oportunidades em **Desenvolvimento Full Stack, Front-end e Java/Backend Júnior**.
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/Vamos_conversar_no_LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/anacarolinaverna/)
-[![GitHub](https://img.shields.io/badge/Veja_meus_projetos-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/carolverna)
-
-<br>
-
----
-
-### 💡 *"Código é ferramenta. Resolver problemas é o objetivo."*
-
-⭐ **Obrigada por visitar meu perfil!**
-
-</div>
