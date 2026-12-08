@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 225" width="100%" role="img" aria-label="Aesthetic Bento Grid: Shipped, Experience and Craft">
+  <defs>
+    <linearGradient id="p1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221933"/>
+      <stop offset="100%" stop-color="#312046"/>
+    </linearGradient>
+    <linearGradient id="p2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#26192c"/>
+      <stop offset="100%" stop-color="#38213a"/>
+    </linearGradient>
+    <linearGradient id="p3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19212c"/>
+      <stop offset="100%" stop-color="#233040"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Card 1: Dusty Lavender -->
+  <g transform="translate(0, 4)">
+    <rect width="320" height="216" rx="22" fill="url(#p1)" stroke="#d8b4fe" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="34" class="mono" font-size="11" font-weight="600" fill="#d8b4fe" letter-spacing="1.4">01 · SHIPPED ✦</text>
+    <text x="24" y="66" class="serif" font-size="22" font-weight="700" fill="#fffaf5">Produtos no <tspan font-style="italic" fill="#fde68a">Ar</tspan></text>
+    <text x="24" y="98" class="sans" font-size="13.5" font-weight="700" fill="#fef3c7">• Pulso (pulso.ninho-br.com)</text>
+    <text x="34" y="116" class="sans" font-size="12" fill="#cfc7e3">Node Serverless · Redis · Gemini API</text>
+    <text x="24" y="144" class="sans" font-size="13.5" font-weight="700" fill="#bbf7d0">• Ninho (Google Play Store)</text>
+    <text x="34" y="162" class="sans" font-size="12" fill="#cfc7e3">React Native · Expo · TS · Firebase</text>
+    <text x="24" y="190" class="sans" font-size="13.5" font-weight="700" fill="#f3e8ff">• Encaixa &amp; Lume (Web Apps)</text>
+  </g>
+
+  <!-- Card 2: Dusty Rose / Warm Plum -->
+  <g transform="translate(340, 4)">
+    <rect width="320" height="216" rx="22" fill="url(#p2)" stroke="#f9a8d4" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="24" y="34" class="mono" font-size="11" font-weight="600" fill="#f9a8d4" letter-spacing="1.4">02 · EXPERIENCE ✦</text>
+    <text x="24" y="66" class="serif" font-size="22" font-weight="700" fill="#fffaf5">Vivência <tspan font-style="italic" fill="#f9a8d4">Real</tspan></text>
+    <text x="24" y="98" class="sans" font-size="13.5" font-weight="700" fill="#fffaf5">• Avanti (VTEX IO · React · TS)</text>
+    <text x="34" y="116" class="sans" font-size="12" fill="#dec7d6">Afubra · Recco · Carajás · Tatiana Loureiro</text>
+    <text x="24" y="144" class="sans" font-size="13.5" font-weight="700" fill="#fffaf5">• TV Globo · TIM · Ogui</text>
+    <text x="34" y="162" class="sans" font-size="12" fill="#dec7d6">Python · SQL · Power BI · RPA · KPIs</text>
+    <text x="24" y="190" class="sans" font-size="13.5" font-weight="700" fill="#fbcfe8">• YetziCom · Git/PRs · Releases</text>
+  </g>
+
+  <!-- Card 3: Twilight Mist / Sage -->
+  <g transform="translate(680, 4)">
+    <rect width="320" height="216" rx="22" fill="url(#p3)" stroke="#99f6e4" stroke-opacity="0.3" stroke-width="1.2"/>
+    <text x="24" y="34" class="mono" font-size="11" font-weight="600" fill="#99f6e4" letter-spacing="1.4">03 · CRAFT &amp; APPSEC ✦</text>
+    <text x="24" y="66" class="serif" font-size="22" font-weight="700" fill="#fffaf5">Engenharia <tspan font-style="italic" fill="#99f6e4">Limpa</tspan></text>
+    <text x="24" y="98" class="sans" font-size="13.5" font-weight="700" fill="#fffaf5">• AppSec (Santander / DIO)</text>
+    <text x="34" y="116" class="sans" font-size="12" fill="#c3d4df">Guard Clauses · Logs HTTP · LGPD</text>
+    <text x="24" y="144" class="sans" font-size="13.5" font-weight="700" fill="#fffaf5">• Full Stack Java (EBAC)</text>
+    <text x="34" y="162" class="sans" font-size="12" fill="#c3d4df">Java · Spring Boot · MySQL · JUnit</text>
+    <text x="24" y="190" class="sans" font-size="13.5" font-weight="700" fill="#ccfbf1">• Eng. Software (Unicesumar · 2027)</text>
+  </g>
+</svg>
