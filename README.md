@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:160a2c,50:4c1d95,100:7c3aed&height=210&section=header&text=Ana%20Carolina%20Verna&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20Front-end%20Dev%20%E2%80%A2%20React%20%E2%80%A2%20TypeScript%20%E2%80%A2%20VTEX%20IO%20%E2%80%A2%20Node.js%20%E2%80%A2%20Python&descAlignY=62&descSize=17&descColor=ede9fe" alt="Ana Carolina Verna Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:160a2c,50:4c1d95,100:7c3aed&height=210&section=header&text=Ana%20Carolina%20Verna&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%2B%20Front-end%20Dev%20%E2%80%A2%20React%20%E2%80%A2%20TypeScript%20%E2%80%A2%20VTEX%20IO%20%E2%80%A2%20Node.js%20%E2%80%A2%20Python&descAlignY=62&descSize=17&descColor=ede9fe" alt="Ana Carolina Verna Banner" />
 </div>
 
 <p align="center">
@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/Pulso%20(Ao%20Vivo)-IA%20Serverless-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Pulso ao vivo" />
   </a>
   <a href="https://play.google.com/store/apps/details?id=com.ninho.familia" target="_blank">
-    <img src="https://img.shields.io/badge/Google%20Play-App%20Ninho-16A34A?style=for-the-badge&logo=google-play&logoColor=white" alt="Ninho Google Play" />
+    <img src="https://img.shields.io/badge/Google_Play-App_Ninho-16A34A?style=for-the-badge&logo=googleplay&logoColor=white" alt="Ninho Google Play" />
   </a>
   <a href="mailto:anacvernav@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-anacvernav%40gmail.com-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -57,7 +57,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3%20%2F%20SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3_%2F_SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
@@ -69,14 +69,14 @@
 ![Java](https://img.shields.io/badge/Java%20%2F%20Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Redis](https://img.shields.io/badge/Upstash%20Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini%20API-4285F4?style=flat-square&logo=google&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 **Dados, Automação & Cibersegurança (AppSec)**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL%20%2F%20MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![RPA](https://img.shields.io/badge/RPA%20%26%20Automação-5B21B6?style=flat-square&logo=robotframework&logoColor=white)
+![RPA](https://img.shields.io/badge/RPA_%26_Automa%C3%A7%C3%A3o-5B21B6?style=flat-square&logo=robotframework&logoColor=white)
 ![AppSec](https://img.shields.io/badge/Cibersegurança%20%2F%20AppSec-0F766E?style=flat-square&logo=owasp&logoColor=white)
 ![Git](https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
