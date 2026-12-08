@@ -6,16 +6,16 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anacarolinaverna/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Ana%20Carolina%20Verna-231a34?style=for-the-badge&logo=linkedin&logoColor=f6c7d7&labelColor=171323" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-231a34?style=for-the-badge&logo=linkedin&logoColor=f6c7d7&labelColor=171323" alt="LinkedIn" />
   </a>
   <a href="https://pulso.ninho-br.com" target="_blank">
-    <img src="https://img.shields.io/badge/Pulso%20Ao%20Vivo-IA%20Serverless-231a34?style=for-the-badge&logo=vercel&logoColor=fde68a&labelColor=171323" alt="Pulso ao vivo" />
+    <img src="https://img.shields.io/badge/Pulso-Ao%20Vivo-231a34?style=for-the-badge&logo=vercel&logoColor=fde68a&labelColor=171323" alt="Pulso ao vivo" />
   </a>
   <a href="https://play.google.com/store/apps/details?id=com.ninho.familia" target="_blank">
-    <img src="https://img.shields.io/badge/Ninho%20App-Google%20Play-231a34?style=for-the-badge&logo=android&logoColor=86efac&labelColor=171323" alt="Ninho Google Play" />
+    <img src="https://img.shields.io/badge/Ninho-Google%20Play-231a34?style=for-the-badge&logo=android&logoColor=86efac&labelColor=171323" alt="Ninho Google Play" />
   </a>
   <a href="mailto:anacvernav@gmail.com">
-    <img src="https://img.shields.io/badge/Contato-anacvernav%40gmail.com-231a34?style=for-the-badge&logo=gmail&logoColor=d8b4fe&labelColor=171323" alt="Email" />
+    <img src="https://img.shields.io/badge/E--mail-anacvernav%40gmail.com-231a34?style=for-the-badge&logo=gmail&logoColor=d8b4fe&labelColor=171323" alt="Email" />
   </a>
 </p>
 
@@ -29,25 +29,9 @@
 
 ```mermaid
 flowchart LR
-  subgraph PULSO["✦ Pulso · IA Serverless (pulso.ninho-br.com)"]
-    direction TB
-    U1["Leitores PT · EN · ES"] --> V["Vercel + Node.js Serverless"]
-    V --> R["Upstash Redis (Cache & Opt-in)"]
-    V --> G["Google Gemini API (Curadoria IA)"]
-    V --> E["Resend (Newsletter Transacional)"]
-  end
-
-  subgraph NINHO["✦ Ninho · Mobile (Google Play)"]
-    direction TB
-    U2["Pais, Crianças & Teens"] --> RN["React Native · Expo · TypeScript"]
-    RN --> Z["Zustand (Estado + 8 Temas)"]
-    RN --> FB["Firebase + Política LGPD"]
-  end
-
-  subgraph ECOM["✦ E-commerce · Avanti (VTEX IO)"]
-    direction TB
-    ST["Store Framework & FastStore"] --> GQ["GraphQL · Master Data · Checkout API"]
-  end
+  P1["Pulso · IA Serverless"] --> P2["Vercel + Node.js"] --> P3["Redis · Gemini · Resend"]
+  N1["Ninho · Google Play"] --> N2["React Native + Expo"] --> N3["Zustand · Firebase · LGPD"]
+  V1["Avanti · VTEX IO"] --> V2["Store Framework + FastStore"] --> V3["GraphQL · MasterData · Checkout"]
 ```
 
 ---
